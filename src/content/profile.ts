@@ -131,15 +131,15 @@ export const certificates = [
 export const skillsUsed: { name: string; where: string[] }[] = [
   {
     name: "HTML",
-    where: ["weather", "taskflow", "vocab-bridge", "rock-paper-scissors"],
+    where: ["weather", "vocab-bridge", "rock-paper-scissors"],
   },
   {
     name: "CSS",
-    where: ["weather", "taskflow", "vocab-bridge", "rock-paper-scissors"],
+    where: ["weather", "vocab-bridge", "rock-paper-scissors"],
   },
   {
     name: "JavaScript",
-    where: ["weather", "taskflow", "vocab-bridge", "rock-paper-scissors"],
+    where: ["weather", "vocab-bridge", "rock-paper-scissors"],
   },
   { name: "React", where: ["4kids"] },
   { name: "TypeScript", where: ["4kids"] },
@@ -152,7 +152,7 @@ export const skillsUsed: { name: string; where: string[] }[] = [
   { name: "Serverless API routes", where: ["weather"] },
   { name: "Vercel", where: ["4kids", "weather"] },
   { name: "Git", where: ["4kids"] },
-  { name: "GitHub", where: ["4kids", "taskflow", "vocab-bridge"] },
+  { name: "GitHub", where: ["4kids", "vocab-bridge"] },
   { name: "Figma", where: [] },
 ];
 
