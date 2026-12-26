@@ -303,46 +303,6 @@ export const projects: Project[] = [
     ],
   },
   {
-    slug: "taskflow",
-    name: "TaskFlow",
-    category: x("Interaction design", "Interaktionsdesign"),
-    summary: x(
-      "A responsive to-do app focused on clean UI, organized logic and consistent interface details.",
-      "Eine responsive To-do-App mit Fokus auf klarer UI, strukturierter Logik und konsistenten Details.",
-    ),
-    live: "https://ali-armani.github.io/taskflow-todo/",
-    tags: ["HTML", "CSS", "JavaScript"],
-    overview: x(
-      "TaskFlow is a fully responsive to-do list application built with HTML, CSS and JavaScript, focused on frontend fundamentals and interaction design.",
-      "TaskFlow ist eine vollständig responsive To-do-App mit HTML, CSS und JavaScript – mit Fokus auf Frontend-Grundlagen und Interaktionsdesign.",
-    ),
-    sections: [
-      {
-        key: "features",
-        items: [
-          x(
-            "Task management with interactive behavior",
-            "Aufgabenverwaltung mit interaktivem Verhalten",
-          ),
-          x("Responsive layouts", "Responsive Layouts"),
-          x(
-            "Organized frontend logic and consistent interface details",
-            "Strukturierte Frontend-Logik und konsistente Details",
-          ),
-        ],
-      },
-      {
-        key: "process",
-        items: [
-          x(
-            "Built with AI-assisted development informed by a prompt engineering course, while retaining responsibility for code quality and implementation decisions.",
-            "Mit KI-gestützter Entwicklung auf Basis eines Prompt-Engineering-Kurses gebaut – die Verantwortung für Codequalität und Entscheidungen blieb bei mir.",
-          ),
-        ],
-      },
-    ],
-  },
-  {
     slug: "rock-paper-scissors",
     name: "Rock Paper Scissors",
     category: x("Game logic", "Spiellogik"),
