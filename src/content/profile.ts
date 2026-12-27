@@ -131,15 +131,15 @@ export const certificates = [
 export const skillsUsed: { name: string; where: string[] }[] = [
   {
     name: "HTML",
-    where: ["weather", "vocab-bridge", "rock-paper-scissors"],
+    where: ["weather", "vocab-bridge"],
   },
   {
     name: "CSS",
-    where: ["weather", "vocab-bridge", "rock-paper-scissors"],
+    where: ["weather", "vocab-bridge"],
   },
   {
     name: "JavaScript",
-    where: ["weather", "vocab-bridge", "rock-paper-scissors"],
+    where: ["weather", "vocab-bridge"],
   },
   { name: "React", where: ["4kids"] },
   { name: "TypeScript", where: ["4kids"] },
