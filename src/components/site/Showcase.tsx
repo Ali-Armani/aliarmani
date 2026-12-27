@@ -22,7 +22,7 @@ export function FlagshipShowcase() {
             01 / {t.more.flagKicker}
           </p>
           <h2 id="flagship" className="text-mega md:col-span-9">
-            4Kids<span className="text-primary-soft">.</span>store
+            4Kids <span className="text-primary-soft">Store</span>
           </h2>
         </div>
 
