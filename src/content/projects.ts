@@ -302,36 +302,6 @@ export const projects: Project[] = [
       },
     ],
   },
-  {
-    slug: "rock-paper-scissors",
-    name: "Rock Paper Scissors",
-    category: x("Game logic", "Spiellogik"),
-    summary: x(
-      "A small interactive game demonstrating fundamental programming logic.",
-      "Ein kleines interaktives Spiel, das grundlegende Programmierlogik zeigt.",
-    ),
-    live: "https://ali-armani.github.io/Rock-Paper-Scissors",
-    tags: ["HTML", "CSS", "JavaScript"],
-    overview: x(
-      "An interactive frontend application built with HTML, CSS and JavaScript, with a responsive layout, dynamic interactions and functional game logic.",
-      "Eine interaktive Frontend-Anwendung mit HTML, CSS und JavaScript – responsive, dynamisch und mit funktionierender Spiellogik.",
-    ),
-    sections: [
-      {
-        key: "features",
-        items: [
-          x(
-            "Responsive layout and clean interface",
-            "Responsives Layout und klare Oberfläche",
-          ),
-          x(
-            "Dynamic interactions and game logic",
-            "Dynamische Interaktionen und Spiellogik",
-          ),
-        ],
-      },
-    ],
-  },
 ];
 
 export const getProject = (slug: string) =>
